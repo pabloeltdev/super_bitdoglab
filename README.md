@@ -5,7 +5,7 @@
   <br>
 </h1>
 
-<h4 align="center">Um conjunto de bibliotecas, inicialmente feitas por mim, para a placa <a href="https://github.com/BitDogLab/BitDogLab" target="_blank">BitdogLab</a>.</h4>
+<h4 align="center">Um conjunto de bibliotecas, inicialmente desenvolvidas por mim, para a placa <a href="https://github.com/BitDogLab/BitDogLab" target="_blank">BitdogLab</a>.</h4>
 
 <p align="center">
   <a href="https://github.com/pabloeltdev/super_bitdoglab">
@@ -27,7 +27,7 @@
 </p>
 
 <p align="center">
-  <a href="#primeiros-passos">Lista</a> •
+  <a href="#lista">Lista</a> •
   <a href="#créditos">Créditos</a> •
   <a href="#licença">Licença</a>
 
@@ -39,7 +39,7 @@
 
 ## Créditos
 
-Esse projeto é possível graças, principalmente, aos seguintes softwares ou produtos:
+Este projeto é possível principalmente graças aos seguintes softwares ou produtos:
 
 - [BitDogLab](https://github.com/BitDogLab/BitDogLab/)
 - [Pico SDK](https://github.com/raspberrypi/pico-sdk)
